@@ -562,10 +562,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "landlord-tips",
         "content_id": "36c202089f0e5441c3acacc502010e66ea54cb89416f8cf67993c3ce818e20eb",
-        "updated_at": "2026-11-29T13:51:09.685Z"
+        "updated_at": "2026-11-29T13:51:17.818Z",
+        "post_id": "926683933861110_122152580481189778"
       }
     }
   }
