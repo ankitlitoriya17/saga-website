@@ -576,5 +576,15 @@
         "post_id": "18113249669242230"
       }
     }
+  },
+  "2026-11-30": {
+    "morning": {
+      "facebook": {
+        "status": "pending",
+        "slug": "campaign-qr-poster-launch",
+        "content_id": "c69099b723a4494bd3511bb8bc99b6f864460bdadf150808f07c91d531138c77",
+        "updated_at": "2026-11-30T01:51:12.014Z"
+      }
+    }
   }
 }
