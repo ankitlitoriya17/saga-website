@@ -587,10 +587,11 @@
         "post_id": "926683933861110_122152632681189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "campaign-qr-poster-launch",
         "content_id": "c69099b723a4494bd3511bb8bc99b6f864460bdadf150808f07c91d531138c77",
-        "updated_at": "2026-11-30T01:51:20.602Z"
+        "updated_at": "2026-11-30T01:51:26.708Z",
+        "container_id": "17896570248617462"
       }
     }
   }
