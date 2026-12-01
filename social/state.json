@@ -627,6 +627,14 @@
         "updated_at": "2026-12-01T01:51:31.835Z",
         "post_id": "18111780932306135"
       }
+    },
+    "evening": {
+      "facebook": {
+        "status": "pending",
+        "slug": "campaign-buy-sell-launch",
+        "content_id": "c41440c62932ebf42651475042a6dd703df995bfc043175cc86006772dd23639",
+        "updated_at": "2026-12-01T13:51:14.122Z"
+      }
     }
   }
 }
