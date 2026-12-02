@@ -671,10 +671,11 @@
         "post_id": "926683933861110_122152887075189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "campaign-qr-poster-launch",
         "content_id": "bda27fa9aac8ac9dbf47cbb226bb83ea9d4b48cc2e15966fd347d5c2e35b4123",
-        "updated_at": "2026-12-02T13:51:38.002Z"
+        "updated_at": "2026-12-02T13:51:43.547Z",
+        "container_id": "17896939311617462"
       }
     }
   }
