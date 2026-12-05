@@ -773,10 +773,11 @@
         "post_id": "926683933861110_122153186169189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "campaign-buy-sell-launch",
         "content_id": "98c448ef0dd5782098193a9dc21695dee6b81e0ae4c3ddc44bff6460dd6d5a0b",
-        "updated_at": "2026-12-05T13:51:15.678Z"
+        "updated_at": "2026-12-05T13:51:20.078Z",
+        "container_id": "17897307477617462"
       }
     }
   }
