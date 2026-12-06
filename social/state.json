@@ -784,10 +784,11 @@
   "2026-12-06": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "rent-receipts",
         "content_id": "7beb0b7158b8b0692dbb099b4045af76ae7a2a5e9fbe3f330c21ff7aacab8e3e",
-        "updated_at": "2026-12-06T01:51:19.856Z"
+        "updated_at": "2026-12-06T01:51:26.482Z",
+        "post_id": "926683933861110_122153235069189778"
       }
     }
   }
