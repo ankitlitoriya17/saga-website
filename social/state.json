@@ -791,10 +791,11 @@
         "post_id": "926683933861110_122153235069189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "rent-receipts",
         "content_id": "7beb0b7158b8b0692dbb099b4045af76ae7a2a5e9fbe3f330c21ff7aacab8e3e",
-        "updated_at": "2026-12-06T01:51:28.131Z"
+        "updated_at": "2026-12-06T01:51:33.438Z",
+        "container_id": "17897373438617462"
       }
     }
   }
