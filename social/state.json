@@ -807,10 +807,11 @@
         "post_id": "926683933861110_122153288967189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "landlord-tips",
         "content_id": "a4b1653efacb0d7a899e51af932568cbc4c45261d4127e32ea1d1f409d887b9c",
-        "updated_at": "2026-12-06T13:51:30.347Z"
+        "updated_at": "2026-12-06T13:51:40.503Z",
+        "container_id": "17897469219617462"
       }
     }
   }
