@@ -834,10 +834,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "list-property",
         "content_id": "e38f20050a801002be3ca2b3f9e29789b63ca3d8e8334e08a7f9883cd1cd1b8d",
-        "updated_at": "2026-12-07T13:51:12.214Z"
+        "updated_at": "2026-12-07T13:51:19.728Z",
+        "post_id": "926683933861110_122153384637189778"
       }
     }
   }
