@@ -875,10 +875,11 @@
         "post_id": "926683933861110_122153481747189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "payment-tracking",
         "content_id": "7fd01fbf243ffbfe12b6cdc65f50b47909ed0b28acf180c50e4944af4cddaeb6",
-        "updated_at": "2026-12-08T13:51:23.648Z"
+        "updated_at": "2026-12-08T13:51:31.058Z",
+        "container_id": "17897711154617462"
       }
     }
   }
