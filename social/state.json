@@ -859,10 +859,11 @@
         "post_id": "926683933861110_122153430627189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "rent-reminders",
         "content_id": "7119111133ce0222742b3f0a1a1f9ca56368905530a5310c067cb504344a1b96",
-        "updated_at": "2026-12-08T01:51:21.955Z"
+        "updated_at": "2026-12-08T01:51:28.690Z",
+        "container_id": "17897661540617462"
       }
     }
   }
