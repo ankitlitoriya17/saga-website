@@ -882,5 +882,15 @@
         "post_id": "18058463489595256"
       }
     }
+  },
+  "2026-12-09": {
+    "morning": {
+      "facebook": {
+        "status": "pending",
+        "slug": "tenant-management",
+        "content_id": "9b1482dfd0c8fb33b8c9b0bb58ca7ac3fdb5a14510c78981af46b3bc7bf43aea",
+        "updated_at": "2026-12-09T01:51:10.253Z"
+      }
+    }
   }
 }
