@@ -936,10 +936,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "get-started",
         "content_id": "7c347eaafd1e0e442bec63ae424c1e4c286d4fbe79c03da4c621680868e46f9b",
-        "updated_at": "2026-12-10T13:51:16.351Z"
+        "updated_at": "2026-12-10T13:51:22.947Z",
+        "post_id": "926683933861110_122153689821189778"
       }
     }
   }
