@@ -954,10 +954,11 @@
   "2026-12-11": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "list-property",
         "content_id": "4c159e771f9c48cd2a4bbcead6cd944573059e41b27b72d34ad1d56d5596e303",
-        "updated_at": "2026-12-11T01:51:13.600Z"
+        "updated_at": "2026-12-11T01:51:19.848Z",
+        "post_id": "926683933861110_122153748273189778"
       }
     }
   }
