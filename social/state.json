@@ -1004,10 +1004,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "tenant-management",
         "content_id": "401103e8ae9186108a2b48ca3ca7f670e13400f47dbdd7de107da8d67c38ea9d",
-        "updated_at": "2026-12-12T13:51:25.055Z"
+        "updated_at": "2026-12-12T13:51:30.746Z",
+        "post_id": "926683933861110_122153894661189778"
       }
     }
   }
