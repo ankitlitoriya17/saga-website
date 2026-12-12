@@ -1011,10 +1011,11 @@
         "post_id": "926683933861110_122153894661189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "tenant-management",
         "content_id": "401103e8ae9186108a2b48ca3ca7f670e13400f47dbdd7de107da8d67c38ea9d",
-        "updated_at": "2026-12-12T13:51:32.156Z"
+        "updated_at": "2026-12-12T13:51:39.222Z",
+        "container_id": "17898141558617462"
       }
     }
   }
