@@ -1038,10 +1038,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "landlord-tips",
         "content_id": "257631ea62286592fd7458a4b162f1268cd1c1a2a5b17b6cdd5ffed3e4aa8b03",
-        "updated_at": "2026-12-13T13:51:17.022Z"
+        "updated_at": "2026-12-13T13:51:23.121Z",
+        "post_id": "926683933861110_122153987589189778"
       }
     }
   }
