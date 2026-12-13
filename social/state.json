@@ -1018,5 +1018,15 @@
         "post_id": "17970303953981303"
       }
     }
+  },
+  "2026-12-13": {
+    "morning": {
+      "facebook": {
+        "status": "pending",
+        "slug": "rent-receipts",
+        "content_id": "a8dfdd979d4c18cbcd9c31152f6ba379f0f4aa7dfe30dc0d11c9ddc6fb3cce36",
+        "updated_at": "2026-12-13T01:51:18.913Z"
+      }
+    }
   }
 }
