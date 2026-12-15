@@ -1113,10 +1113,11 @@
         "post_id": "926683933861110_122154190125189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "payment-tracking",
         "content_id": "c2a1142f1b97b55ec6ccacb28afa23e727438267bfe3cf7a12cf46ea66d42c2e",
-        "updated_at": "2026-12-15T13:51:23.609Z"
+        "updated_at": "2026-12-15T13:51:30.453Z",
+        "container_id": "17898479007617462"
       }
     }
   }
