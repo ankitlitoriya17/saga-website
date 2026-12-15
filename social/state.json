@@ -1090,10 +1090,11 @@
   "2026-12-15": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "rent-reminders",
         "content_id": "4677f226cd5b755853e35de1d7a5eaeee2dfbb37f520430dc9dc19e6b04835f1",
-        "updated_at": "2026-12-15T01:51:26.640Z"
+        "updated_at": "2026-12-15T01:51:38.808Z",
+        "post_id": "926683933861110_122154140325189778"
       }
     }
   }
