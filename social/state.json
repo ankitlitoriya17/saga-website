@@ -1140,10 +1140,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "rent-receipts",
         "content_id": "e1e624a68cd071be684d86cde8987548354dd6698f6b05ad73cccf06c4656bdf",
-        "updated_at": "2026-12-16T13:51:09.130Z"
+        "updated_at": "2026-12-16T13:51:15.595Z",
+        "post_id": "926683933861110_122154291063189778"
       }
     }
   }
