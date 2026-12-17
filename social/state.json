@@ -1181,10 +1181,11 @@
         "post_id": "926683933861110_122154384585189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "get-started",
         "content_id": "3c239f62c551f4d9d1a8b276bbe9d38a4528a181264183822e879b873b8b89aa",
-        "updated_at": "2026-12-17T13:51:26.904Z"
+        "updated_at": "2026-12-17T13:51:32.394Z",
+        "container_id": "17898795078617462"
       }
     }
   }
