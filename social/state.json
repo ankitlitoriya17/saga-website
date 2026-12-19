@@ -1249,10 +1249,11 @@
         "post_id": "926683933861110_122154593079189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "tenant-management",
         "content_id": "abc77c0e942d0e979b06b0955aab346a2db46393507b2be8b221b4acec038f57",
-        "updated_at": "2026-12-19T13:51:27.362Z"
+        "updated_at": "2026-12-19T13:51:34.615Z",
+        "container_id": "17899043547617462"
       }
     }
   }
