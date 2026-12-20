@@ -1260,10 +1260,11 @@
   "2026-12-20": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "rent-receipts",
         "content_id": "5b70238e010da0b7d3275edea59748c426e2355971c56a554a5e60273ae413b8",
-        "updated_at": "2026-12-20T01:51:10.785Z"
+        "updated_at": "2026-12-20T01:51:18.851Z",
+        "post_id": "926683933861110_122154642819189778"
       }
     }
   }
