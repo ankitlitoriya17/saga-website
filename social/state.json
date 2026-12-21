@@ -1317,10 +1317,11 @@
         "post_id": "926683933861110_122154797055189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "list-property",
         "content_id": "3ddac03f96056bc6d1561ccb76d37e439e8c167c5167bebdae580fd55f103fc3",
-        "updated_at": "2026-12-21T13:51:46.805Z"
+        "updated_at": "2026-12-21T13:51:52.405Z",
+        "container_id": "17899269312617462"
       }
     }
   }
