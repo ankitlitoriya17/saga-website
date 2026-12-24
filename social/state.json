@@ -1403,10 +1403,11 @@
         "post_id": "926683933861110_122155037283189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "landlord-tips",
         "content_id": "b2023abd2652e498c9eeb0710226e2ef7c476d11f783ba2149fca0e1d7c67266",
-        "updated_at": "2026-12-24T01:51:24.774Z"
+        "updated_at": "2026-12-24T01:51:31.825Z",
+        "container_id": "17899521258617462"
       }
     }
   }
