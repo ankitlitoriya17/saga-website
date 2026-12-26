@@ -1485,6 +1485,12 @@
         "content_id": "e243bc9e174655b8b4f428b342b129de0cad4de69cf30b731d997370bd806e69",
         "updated_at": "2026-12-26T13:51:35.011Z",
         "post_id": "926683933861110_122155328613189778"
+      },
+      "instagram": {
+        "status": "pending",
+        "slug": "tenant-management",
+        "content_id": "e243bc9e174655b8b4f428b342b129de0cad4de69cf30b731d997370bd806e69",
+        "updated_at": "2026-12-26T13:51:36.448Z"
       }
     }
   }
