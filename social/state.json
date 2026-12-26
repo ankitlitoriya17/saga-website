@@ -1464,10 +1464,11 @@
   "2026-12-26": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "payment-tracking",
         "content_id": "54d322023f69cec84bd55299c2a7f89cc55a97933ccc5daa99f724296818da54",
-        "updated_at": "2026-12-26T01:51:31.586Z"
+        "updated_at": "2026-12-26T01:51:38.297Z",
+        "post_id": "926683933861110_122155281711189778"
       }
     }
   }
