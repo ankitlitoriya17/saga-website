@@ -1555,10 +1555,11 @@
         "post_id": "926683933861110_122155577451189778"
       },
       "instagram": {
-        "status": "pending",
+        "status": "container_created",
         "slug": "list-property",
         "content_id": "ea020843ca8c47153d00e9cb13cd2f7077593de7ce613b0d15e5a84c83a532ca",
-        "updated_at": "2026-12-28T13:51:42.212Z"
+        "updated_at": "2026-12-28T13:51:47.853Z",
+        "container_id": "17900022279617462"
       }
     }
   }
