@@ -1668,10 +1668,11 @@
   "2027-01-01": {
     "morning": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "list-property",
         "content_id": "034160da61f0ac5d5436275e21c8dd136a12983f2047decabd47fdf519fac90b",
-        "updated_at": "2027-01-01T01:51:11.108Z"
+        "updated_at": "2027-01-01T01:51:16.961Z",
+        "post_id": "926683933861110_122155995021189778"
       }
     }
   }
