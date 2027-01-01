@@ -1684,10 +1684,11 @@
     },
     "evening": {
       "facebook": {
-        "status": "pending",
+        "status": "published",
         "slug": "rent-reminders",
         "content_id": "283f2a429aba2f4ed8c963212b5808ef8e461042dd66676eae5efeaea6c545ef",
-        "updated_at": "2027-01-01T13:51:08.867Z"
+        "updated_at": "2027-01-01T13:51:17.350Z",
+        "post_id": "926683933861110_122156052177189778"
       }
     }
   }
